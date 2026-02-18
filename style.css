@@ -1,0 +1,107 @@
+/* BODY */
+body {
+    background: #0b0b0b;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+
+/* HERO SECTION */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-title {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.hero-text {
+    color: #aaa;
+}
+
+.hero-img {
+    border-radius: 10px;
+}
+
+
+/* FEATURES SECTION */
+.features {
+    padding: 100px 0;
+}
+
+.card-dark {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card-dark:hover {
+    transform: translateY(-10px);
+    background: #1c1c1c;
+}
+
+.feature-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+
+/* ABOUT SECTION */
+.about {
+    padding: 100px 0;
+    background: #111;
+}
+
+.about-img {
+    border-radius: 10px;
+}
+
+
+/* CONTACT SECTION */
+.contact {
+    padding: 100px 0;
+}
+
+.form-control {
+    background: #111;
+    border: none;
+    color: white;
+}
+
+.form-control:focus {
+    background: #111;
+    color: white;
+    box-shadow: none;
+}
+
+
+/* FOOTER */
+.footer {
+    background: black;
+    padding: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 22px;
+    margin: 0 10px;
+    transition: 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.social-icons a:hover {
+    color: #0d6efd;
+    transform: translateY(-3px);
+}
